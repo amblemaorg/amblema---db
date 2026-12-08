@@ -1,3 +1,7 @@
 backup/
 builds/
+data/
+backups/
 .env
+.env.prod
+
